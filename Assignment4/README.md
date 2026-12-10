@@ -10,11 +10,8 @@
 <img width="2880" height="1704" alt="image" src="https://github.com/user-attachments/assets/fa506e5e-7eaf-4f20-b95d-12be06737694" />
 
 
- Career Map Discussion - Assignment 7 surprised me the most, because I learned how important it is to test programs and fix errors so they don't crash.
-
- 
  Answer to discussion prompt - In Assignment 4, I learned how to use Python to store and find student grades. In the real world, companies can use programs like this to keep track of employees, customers, and important information. For example, a company could use a similar program to find an employee's information and check their work performance. This assignment showed me how Python can help companies save time and keep information organized.
 
 
 
-AI assistance -Yes, I used AI to help me with using stronger words and making it look professional. 
+AI assistance - Yes, I used AI to help me with using stronger words and making it look professional. 
